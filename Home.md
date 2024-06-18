@@ -1,1 +1,1 @@
-Welcome to the Bestwebhost wiki!
+Welcome to the Bestwebhost activity wiki!
